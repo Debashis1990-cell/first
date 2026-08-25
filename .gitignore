@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# generated output files (regenerated on each run — no need to version these)
+master_data.csv
+filtered_master_data.csv
